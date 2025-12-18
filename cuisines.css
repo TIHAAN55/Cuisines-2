@@ -1,0 +1,35 @@
+h1 {
+    background-color: chocolate;
+    /* lesson 2 */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#The-USA {
+    background-color: blue;
+    /* lesson 2 */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#Italy {
+    background-color: greenyellow;
+    /* lesson 2 */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#Germany {
+    background-color: firebrick;
+    /* lesson 2 */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#France {
+    background-color: darkblue;
+    /* lesson 2 */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#Bangladesh {
+    background-color: darkgreen;
+    /* lesson 2 */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
